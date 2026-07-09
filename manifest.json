@@ -1,0 +1,19 @@
+{
+  "name": "CA Task Tracker — by Reconense",
+  "short_name": "CA Tracker",
+  "description": "Client compliance & fees, in one place",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14143f",
+  "theme_color": "#14143f",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "991x1008",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
